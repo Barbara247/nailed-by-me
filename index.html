@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NAILED-BY-ME</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff0f6;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff5fa2;
+      color: white;
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    section {
+      padding: 30px 15px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #d63384;
+      text-align: center;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background: #ffe3ed;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .prices p {
+      background: #ffe3ed;
+      padding: 10px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: 10px auto;
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      background-color: #ff5fa2;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #d63384;
+    }
+
+    footer {
+      background-color: #f8c8dc;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>💅 NAILED-BY-ME</h1>
+  <p>Luxury nails. Clean work. Perfect finish.</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p style="text-align:center;">
+    NAILED-BY-ME specializes in high-quality,durable and beautiful nail sets designed to
+    boost your confidence and style. Clean, classy, and creative.We focus on hygiene,creativity and customer satisfaction.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <ul>
+    <li>✨ Acrylic Nails</li>
+    <li>✨ Gel Nails</li>
+    <li>✨ French Tips</li>
+    <li>✨ Ombre Nails</li>
+    <li>✨ Custom Nail Art</li>
+    <li>✨ Press-On Nails</li>
+    <li>✨ Manicure & Pedicure</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Price List</h2>
+  <div class="prices">
+    <p><strong>Acrylic Full Set:</strong> GHS 150+</p>
+    <p><strong>Gel Nails:</strong> GHS 120+</p>
+    <p><strong>French Tips:</strong> GHS 100+</p>
+    <p><strong>Custom Designs:</strong> GHS 50+</p>
+  </div>
+</section>
+
+<section>
+  <h2>Nail Gallery</h2>
+  <div class="gallery">
+    <img src="images/nail1.jpeg" alt="Nail design">
+    <img src="images/nailbar.jpeg" alt="Nail design">
+  </div>
+</section>
+
+<section>
+  <h2>Book Appointment</h2>
+  <button onclick="bookNow()">Book Now</button>
+  <p id="msg" style="text-align:center;"></p>
+</section>
+
+<footer>
+  © 2026 Nailed By Me | All Rights Reserved
+</footer>
+
+<script>
+  function bookNow() {
+    document.getElementById("msg").innerText =
+      "📩 DM us on Instagram  and Snapchat @nailedbyme or WhatsApp to book 💕";
+  }
+</script>
+
+</body>
+</html>
